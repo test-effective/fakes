@@ -26,7 +26,7 @@ export interface RegisterFakepointsOptions {
  * });
  *
  * // Register fakepoints with a reset for the state they keep
- * registerFakepoints(() => [{ provide: Api, useClass: FakeApi }], {
+ * registerFakepoints(() => setupUserHandlers(failingMethods), {
  *   reset: () => failingMethods.clear(),
  * });
  * ```

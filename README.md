@@ -405,6 +405,7 @@ A fakepoints file often keeps state next to its fake, like a queued failure or a
 ```typescript
 // src/users/user.fakepoints.ts
 import { registerFakepoints } from '@test-effective/fakes';
+import { setupUserHandlers } from './handlers';
 
 const failingMethods = new Set<string>();
 
@@ -412,7 +413,7 @@ export function failNextCall(method: string) {
   failingMethods.add(method);
 }
 
-registerFakepoints(() => [{ provide: UserApi, useClass: FakeUserApi }], {
+registerFakepoints(() => setupUserHandlers(failingMethods), {
   reset: () => failingMethods.clear(),
 });
 ```
