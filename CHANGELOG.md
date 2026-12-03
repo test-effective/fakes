@@ -1,5 +1,11 @@
 # @test-effective/fakes
 
+## 0.5.0
+
+### Minor Changes
+
+- ✨ added `registerFakepointsReset()`, a `reset` option on `registerFakepoints()` and `resetAllFakepoints()` to clear fakepoints state between tests (by [@francesco-agnoletto](https://github.com/francesco-agnoletto) in [#14](https://github.com/test-effective/fakes/pull/14))
+
 ## 0.4.0
 
 ### Minor Changes
